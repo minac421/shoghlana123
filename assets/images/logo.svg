@@ -1,0 +1,27 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563EB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1D4ED8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="60" cy="60" r="55" fill="url(#logoGradient)" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Tool Icon -->
+  <g transform="translate(30, 30)">
+    <!-- Wrench -->
+    <path d="M45 15L50 10C52 8 55 8 57 10L60 13C62 15 62 18 60 20L55 25L50 20L45 15Z" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+    
+    <!-- Hammer -->
+    <path d="M15 45L10 50C8 52 8 55 10 57L13 60C15 62 18 62 20 60L25 55L20 50L15 45Z" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+    
+    <!-- Screwdriver -->
+    <rect x="35" y="25" width="4" height="30" rx="2" fill="#ffffff" transform="rotate(45 37 40)"/>
+    <circle cx="37" cy="27" r="3" fill="#FCD34D"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="60" y="95" text-anchor="middle" fill="#1F2937" font-family="Arial, sans-serif" font-size="14" font-weight="bold">شغلانة</text>
+</svg>
